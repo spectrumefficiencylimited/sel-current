@@ -2911,11 +2911,11 @@ observed_date,service,link_mode,assignment_count,distinct_licences,distinct_lice
 2026-11-27,Aeronautical,Unspecified,9,9,8
 2026-11-27,Aeronautical,Mobile Transmit,4,4,2
 2026-11-27,Aeronautical,Repeater,4,4,2
-2026-11-28,Spectrum Licence,Unspecified,30679,30610,26
+2026-11-28,Spectrum Licence,Unspecified,30665,30596,26
 2026-11-28,Fixed Link,Bi-directional,15224,15224,280
 2026-11-28,Land Mobile,Simplex,13914,3370,2361
-2026-11-28,Land Mobile,Repeater,10178,6208,894
-2026-11-28,Land Mobile,Mobile Transmit,6235,6233,898
+2026-11-28,Land Mobile,Repeater,10177,6207,894
+2026-11-28,Land Mobile,Mobile Transmit,6234,6232,898
 2026-11-28,Broadcasting,Unspecified,2385,2285,130
 2026-11-28,Satellite & Space,Unspecified,1655,1624,24
 2026-11-28,Fixed Link,Uni-directional,1201,829,125
