@@ -2942,8 +2942,8 @@ observed_date,service,link_mode,assignment_count,distinct_licences,distinct_lice
 2026-11-29,Spectrum Licence,Unspecified,30665,30596,26
 2026-11-29,Fixed Link,Bi-directional,15224,15224,280
 2026-11-29,Land Mobile,Simplex,13914,3370,2361
-2026-11-29,Land Mobile,Repeater,10177,6207,894
-2026-11-29,Land Mobile,Mobile Transmit,6234,6232,898
+2026-11-29,Land Mobile,Repeater,10177,6207,895
+2026-11-29,Land Mobile,Mobile Transmit,6234,6232,899
 2026-11-29,Broadcasting,Unspecified,2385,2285,130
 2026-11-29,Satellite & Space,Unspecified,1655,1624,24
 2026-11-29,Fixed Link,Uni-directional,1201,829,125

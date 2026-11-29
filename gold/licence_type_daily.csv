@@ -5672,8 +5672,8 @@ observed_date,licence_type,assignment_count,distinct_licensees
 2026-11-29,Other (Spectrum),30064,6
 2026-11-29,Land Simplex,13606,2344
 2026-11-29,Fixed >=1 GHz (Bi-directional),10611,148
-2026-11-29,Land Repeater,10137,861
-2026-11-29,Land Mobile - Mobile Transmit,6198,868
+2026-11-29,Land Repeater,10137,862
+2026-11-29,Land Mobile - Mobile Transmit,6198,869
 2026-11-29,Fixed <1 GHz; BW <=50 kHz (Bi-directional),2755,163
 2026-11-29,VHF FM,1789,111
 2026-11-29,Fixed Bi-directional Point-to-Multipoint,1643,69
