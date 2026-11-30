@@ -5723,15 +5723,15 @@ observed_date,licence_type,assignment_count,distinct_licensees
 2026-11-29,Amateur TV Repeater,4,1
 2026-11-29,Aero Mobile (Route),2,2
 2026-11-29,Radar,2,1
-2026-11-30,Other (Spectrum),30104,6
-2026-11-30,Land Simplex,13606,2344
-2026-11-30,Fixed >=1 GHz (Bi-directional),10613,148
-2026-11-30,Land Repeater,10118,862
-2026-11-30,Land Mobile - Mobile Transmit,6179,869
+2026-11-30,Other (Spectrum),30137,6
+2026-11-30,Land Simplex,13604,2343
+2026-11-30,Fixed >=1 GHz (Bi-directional),10617,148
+2026-11-30,Land Repeater,10119,862
+2026-11-30,Land Mobile - Mobile Transmit,6180,869
 2026-11-30,Fixed <1 GHz; BW <=50 kHz (Bi-directional),2755,163
 2026-11-30,VHF FM,1789,111
 2026-11-30,Fixed Bi-directional Point-to-Multipoint,1643,69
-2026-11-30,Satellite,1496,22
+2026-11-30,Satellite,1494,22
 2026-11-30,Paging,1121,97
 2026-11-30,Maritime Coast Station,720,51
 2026-11-30,Fixed < 1GHz; BW >50kHz (Uni-directional),603,85
