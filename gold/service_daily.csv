@@ -3219,11 +3219,11 @@ observed_date,service,link_mode,assignment_count,distinct_licences,distinct_lice
 2026-12-08,Aeronautical,Unspecified,9,9,8
 2026-12-08,Aeronautical,Mobile Transmit,4,4,2
 2026-12-08,Aeronautical,Repeater,4,4,2
-2026-12-09,Spectrum Licence,Unspecified,30818,30747,26
-2026-12-09,Fixed Link,Bi-directional,15284,15282,281
-2026-12-09,Land Mobile,Simplex,13925,3370,2361
-2026-12-09,Land Mobile,Repeater,10168,6196,895
-2026-12-09,Land Mobile,Mobile Transmit,6223,6221,899
+2026-12-09,Spectrum Licence,Unspecified,30828,30759,26
+2026-12-09,Fixed Link,Bi-directional,15284,15284,281
+2026-12-09,Land Mobile,Simplex,13931,3371,2362
+2026-12-09,Land Mobile,Repeater,10162,6192,895
+2026-12-09,Land Mobile,Mobile Transmit,6219,6217,899
 2026-12-09,Broadcasting,Unspecified,2385,2285,130
 2026-12-09,Satellite & Space,Unspecified,1685,1654,24
 2026-12-09,Fixed Link,Uni-directional,1202,830,126
