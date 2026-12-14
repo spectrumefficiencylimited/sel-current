@@ -1,11 +1,11 @@
 service,assignment_count,distinct_licensees
-Spectrum Licence,30828,26
-Land Mobile,30316,2754
+Spectrum Licence,30851,26
+Land Mobile,30333,2753
 Fixed Link,16492,372
 Broadcasting,2385,130
-Satellite & Space,1685,24
+Satellite & Space,1689,24
 Paging,1121,97
-Maritime,960,87
+Maritime,944,86
 Aeronautical,789,88
 Amateur,656,81
 General User Licence,576,1
