@@ -3416,14 +3416,14 @@ observed_date,service,link_mode,assignment_count,distinct_licences,distinct_lice
 2026-12-15,Aeronautical,Mobile Transmit,4,4,2
 2026-12-15,Aeronautical,Repeater,4,4,2
 2026-12-16,Spectrum Licence,Unspecified,30892,30823,26
-2026-12-16,Fixed Link,Bi-directional,15296,15296,281
+2026-12-16,Fixed Link,Bi-directional,15294,15294,280
 2026-12-16,Land Mobile,Simplex,13946,3375,2362
-2026-12-16,Land Mobile,Repeater,10165,6195,895
-2026-12-16,Land Mobile,Mobile Transmit,6222,6220,899
+2026-12-16,Land Mobile,Repeater,10163,6193,895
+2026-12-16,Land Mobile,Mobile Transmit,6220,6218,899
 2026-12-16,Broadcasting,Unspecified,2385,2285,130
 2026-12-16,Satellite & Space,Unspecified,1690,1659,24
 2026-12-16,Fixed Link,Uni-directional,1200,828,125
-2026-12-16,Paging,Unspecified,1121,175,97
+2026-12-16,Paging,Unspecified,1120,174,96
 2026-12-16,Aeronautical,Base Station,772,517,84
 2026-12-16,Maritime,Unspecified,704,174,50
 2026-12-16,General User Licence,Unspecified,576,23,1
