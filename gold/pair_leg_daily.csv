@@ -2705,8 +2705,8 @@ observed_date,service,pair_leg,assignment_count,distinct_licences
 2026-12-16,General User Licence,Return leg (#),23,2
 2026-12-16,Radiodetermination,Return leg (#),16,16
 2026-12-16,Aeronautical,Return leg (#),1,1
-2026-12-17,Spectrum Licence,Primary leg,30892,30823
-2026-12-17,Land Mobile,Primary leg,24106,9564
+2026-12-17,Spectrum Licence,Primary leg,30921,30852
+2026-12-17,Land Mobile,Primary leg,24105,9563
 2026-12-17,Fixed Link,Primary leg,8868,8496
 2026-12-17,Fixed Link,Return leg (#),7626,7626
 2026-12-17,Land Mobile,Return leg (#),6226,6225
