@@ -2771,8 +2771,8 @@ observed_date,service,pair_leg,assignment_count,distinct_licences
 2026-12-19,General User Licence,Return leg (#),23,2
 2026-12-19,Radiodetermination,Return leg (#),16,16
 2026-12-19,Aeronautical,Return leg (#),1,1
-2026-12-20,Spectrum Licence,Primary leg,30921,30852
-2026-12-20,Land Mobile,Primary leg,24105,9563
+2026-12-20,Spectrum Licence,Primary leg,30935,30863
+2026-12-20,Land Mobile,Primary leg,24106,9563
 2026-12-20,Fixed Link,Primary leg,8869,8497
 2026-12-20,Fixed Link,Return leg (#),7627,7627
 2026-12-20,Land Mobile,Return leg (#),6226,6225
@@ -2783,7 +2783,7 @@ observed_date,service,pair_leg,assignment_count,distinct_licences
 2026-12-20,Aeronautical,Primary leg,788,533
 2026-12-20,General User Licence,Primary leg,553,23
 2026-12-20,Amateur,Primary leg,468,422
-2026-12-20,Radiodetermination,Primary leg,280,267
+2026-12-20,Radiodetermination,Primary leg,289,270
 2026-12-20,Telemetry & Telecommand,Primary leg,248,232
 2026-12-20,Amateur,Return leg (#),188,171
 2026-12-20,Maritime,Return leg (#),142,131

@@ -28,8 +28,8 @@ VHF (30-300 MHz),5,Amateur,284
 VHF (30-300 MHz),5,General User Licence,105
 VHF (30-300 MHz),5,Telemetry & Telecommand,79
 VHF (30-300 MHz),5,Radiodetermination,45
-UHF (300 MHz-3 GHz),6,Spectrum Licence,26737
-UHF (300 MHz-3 GHz),6,Land Mobile,17783
+UHF (300 MHz-3 GHz),6,Spectrum Licence,26743
+UHF (300 MHz-3 GHz),6,Land Mobile,17784
 UHF (300 MHz-3 GHz),6,Fixed Link,5391
 UHF (300 MHz-3 GHz),6,Satellite & Space,826
 UHF (300 MHz-3 GHz),6,Amateur,330
@@ -42,11 +42,11 @@ UHF (300 MHz-3 GHz),6,Paging,28
 UHF (300 MHz-3 GHz),6,Meteorological,18
 UHF (300 MHz-3 GHz),6,Aeronautical,3
 SHF (3-30 GHz),7,Fixed Link,9928
-SHF (3-30 GHz),7,Spectrum Licence,4184
+SHF (3-30 GHz),7,Spectrum Licence,4192
 SHF (3-30 GHz),7,Satellite & Space,803
 SHF (3-30 GHz),7,Outside Broadcast,48
 SHF (3-30 GHz),7,General User Licence,45
-SHF (3-30 GHz),7,Radiodetermination,20
+SHF (3-30 GHz),7,Radiodetermination,26
 SHF (3-30 GHz),7,Meteorological,15
 SHF (3-30 GHz),7,Aeronautical,6
 SHF (3-30 GHz),7,Amateur,2
@@ -55,6 +55,7 @@ EHF (>30 GHz),8,Fixed Link,357
 EHF (>30 GHz),8,Satellite & Space,54
 EHF (>30 GHz),8,General User Licence,20
 EHF (>30 GHz),8,Meteorological,5
+EHF (>30 GHz),8,Radiodetermination,3
 Unknown,99,Amateur,12
 Unknown,99,Satellite & Space,7
 Unknown,99,Land Mobile,1
