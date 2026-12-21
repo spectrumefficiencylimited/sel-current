@@ -3557,7 +3557,7 @@ observed_date,service,link_mode,assignment_count,distinct_licences,distinct_lice
 2026-12-20,Aeronautical,Repeater,4,4,2
 2026-12-21,Spectrum Licence,Unspecified,30933,30864,26
 2026-12-21,Fixed Link,Bi-directional,15296,15296,280
-2026-12-21,Land Mobile,Simplex,13947,3375,2361
+2026-12-21,Land Mobile,Simplex,13950,3376,2361
 2026-12-21,Land Mobile,Repeater,10164,6194,895
 2026-12-21,Land Mobile,Mobile Transmit,6221,6219,899
 2026-12-21,Broadcasting,Unspecified,2385,2285,130
