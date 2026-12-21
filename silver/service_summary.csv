@@ -1,5 +1,5 @@
 service,assignment_count,distinct_licensees
-Spectrum Licence,30935,26
+Spectrum Licence,30933,26
 Land Mobile,30332,2752
 Fixed Link,16496,370
 Broadcasting,2385,130
@@ -9,7 +9,7 @@ Maritime,944,86
 Aeronautical,789,88
 Amateur,656,81
 General User Licence,576,1
-Radiodetermination,305,12
+Radiodetermination,314,12
 Telemetry & Telecommand,248,76
 Outside Broadcast,98,5
 Meteorological,38,7
