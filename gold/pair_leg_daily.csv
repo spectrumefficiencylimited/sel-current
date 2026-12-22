@@ -2816,10 +2816,10 @@ observed_date,service,pair_leg,assignment_count,distinct_licences
 2026-12-21,Radiodetermination,Return leg (#),16,16
 2026-12-21,Aeronautical,Return leg (#),1,1
 2026-12-22,Spectrum Licence,Primary leg,30956,30887
-2026-12-22,Land Mobile,Primary leg,24109,9564
+2026-12-22,Land Mobile,Primary leg,24113,9568
 2026-12-22,Fixed Link,Primary leg,8869,8497
 2026-12-22,Fixed Link,Return leg (#),7627,7627
-2026-12-22,Land Mobile,Return leg (#),6226,6225
+2026-12-22,Land Mobile,Return leg (#),6227,6226
 2026-12-22,Broadcasting,Primary leg,2385,2285
 2026-12-22,Satellite & Space,Primary leg,1690,1659
 2026-12-22,Paging,Primary leg,1120,174
