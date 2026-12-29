@@ -99,6 +99,7 @@ jobs:
           rm -rf _site
           mkdir -p _site/silver _site/gold
           cp index.html analyser.html SpectrumEfficiencyLimited.png _site/
+          cp -R assets _site/assets   # the analyser, built by scripts/build-analyser.sh
           cp silver/band_service_matrix.csv \
              silver/band_summary.csv \
              silver/site_plot.csv \
@@ -117,10 +118,7 @@ jobs:
           # them to main and this step publishes whatever main currently holds.
           # Missing them is not fatal to the rest of the site, but the analyser
           # is inert without them, so say so loudly rather than deploy silence.
-          # nz-coastline.geojson is committed source, not a daily export, but it
-          # ships from the same place and the analyser's map is a graticule
-          # without it.
-          for f in analyser-index.json analyser-sites.json prism-meta.json nz-coastline.geojson; do
+          for f in band-plan-index.json channel-plans.json sel-current-meta.json; do
             if [ -f "silver/$f" ]; then
               cp "silver/$f" _site/silver/
             else

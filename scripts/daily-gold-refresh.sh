@@ -20,19 +20,36 @@
 set -uo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-EXPORTER="$SCRIPT_DIR/export-prism-index.py"
+EXPORTER="$SCRIPT_DIR/export-gold-index.py"
 
 REPO_URL="https://github.com/spectrumefficiencylimited/sel-current.git"
 WORK="${SEL_REFRESH_DIR:-$HOME/R/.sel-current-gold-refresh}"
 PYTHON="${SEL_REFRESH_PYTHON:-$HOME/seff-data/venv/bin/python}"
-WAREHOUSE="${SEL_WAREHOUSE:-$HOME/seff-data/data/gold.duckdb}"
+WAREHOUSE="${SEL_WAREHOUSE:-$HOME/seff-data/data/gold-live.duckdb}"
 BRANCH="main"
-TARGETS=(silver/analyser-index.json silver/analyser-sites.json silver/prism-meta.json)
+ACCOUNT="spectrumefficiencylimited"
+AUTHOR_EMAIL="52371274+$ACCOUNT@users.noreply.github.com"   # commits here are public: never a real address
+export PATH="$PATH:/opt/homebrew/bin"                          # launchd's PATH has no gh
+ALERT="${SEL_ALERT_CMD:-$HOME/seff-backend/.venv/bin/python $HOME/seff-backend/scripts/ops/alert.py}"
+TARGETS=(silver/band-plan-index.json silver/channel-plans.json silver/sel-current-meta.json)
 DRY_RUN=0
 [ "${1:-}" = "--dry-run" ] && DRY_RUN=1
 
 say() { printf '%s  %s\n' "$(date '+%Y-%m-%d %H:%M:%S')" "$*"; }
-die() { say "FAILED: $*"; exit 1; }
+die() {
+  say "FAILED: $*"
+  # Pushes were refused every day from 11 to 30 December 2026 and nobody was told.
+  [ "$DRY_RUN" -eq 1 ] || $ALERT open sel_current_publish "sel-current was not published: $*" || true
+  exit 1
+}
+
+# Push as the account that owns this repository, whichever gh account is active. The token is read when git asks for it
+# and goes to git alone: it is not printed, written to a file or put in the URL.
+push() {
+  git -c credential.helper= \
+      -c credential.helper="!f() { test \"\$1\" = get && echo username=x-access-token && echo password=\$(gh auth token --user $ACCOUNT); }; f" \
+      push -q "$@"
+}
 
 say "=== daily gold refresh ==="
 
@@ -43,7 +60,7 @@ say "=== daily gold refresh ==="
 # The warehouse is maintained by seff-data's own schedule. If that has stalled
 # there is nothing new to publish, and quietly re-publishing stale numbers would
 # hide the stall rather than surface it.
-age_days=$(( ( $(date +%s) - $(stat -f %m "$WAREHOUSE") ) / 86400 ))
+age_days=$(( ( $(date +%s) - $(stat -L -f %m "$WAREHOUSE") ) / 86400 ))
 say "warehouse last written ${age_days}d ago"
 [ "$age_days" -gt 3 ] && say "WARNING: warehouse is ${age_days}d old — check seff-data's schedule"
 
@@ -72,6 +89,7 @@ mkdir -p "$WORK/silver"
 git add -- "${TARGETS[@]}" || die "git add failed"
 if git diff --cached --quiet -- "${TARGETS[@]}"; then
   say "no change — nothing to publish"
+  [ "$DRY_RUN" -eq 1 ] || $ALERT close sel_current_publish || true
   exit 0
 fi
 
@@ -79,15 +97,18 @@ if [ "$DRY_RUN" -eq 1 ]; then
   say "DRY RUN — would commit and push:"
   git --no-pager diff --cached --stat -- "${TARGETS[@]}"
   git reset -q HEAD -- "${TARGETS[@]}"
+  push --dry-run origin "$BRANCH" || die "GitHub would refuse the push"
+  say "GitHub accepts pushes as $ACCOUNT"
   exit 0
 fi
 
 git -c user.name="sel-gold-refresh" \
-    -c user.email="spectrum.efficiency.limited@gmail.com" \
+    -c user.email="$AUTHOR_EMAIL" \
     commit -q -m "🗓 Daily analyser index: $(date '+%Y-%m-%d') from seff-data gold" \
     -- "${TARGETS[@]}" || die "commit failed"
 
 git pull -q --rebase origin "$BRANCH" || die "rebase onto origin/$BRANCH failed"
-git push -q origin "$BRANCH" || die "push failed"
+push origin "$BRANCH" || die "push failed"
 say "pushed $(git rev-parse --short HEAD)"
+$ALERT close sel_current_publish || true
 say "=== done ==="

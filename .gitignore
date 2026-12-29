@@ -9,9 +9,7 @@ silver/combined_licences.duckdb
 # Full client x service cross-tab: ~530 KB regenerated every run, published only.
 silver/licensee_service_current.csv
 
-# analyser.html is now source, not a build output: it reads its data live from
-# silver/analyser-index.json rather than having a snapshot baked into it, so
-# there is nothing to generate and nothing to drift.
+# analyser.html and assets/ are built by scripts/build-analyser.sh and committed: the hourly workflow cannot build them.
 
 # Staging directory for the GitHub Pages deployment.
 _site/
